@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>README Studio — GitHub Profile README Generator</title>
+<meta name="description" content="Create a clean GitHub profile README in minutes. Pick a template, add your skills and projects, preview live, then copy or download the markdown.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23ffd6e0'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%233a2438' font-family='Arial' font-weight='bold'%3ER%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#" aria-label="README Studio home">
+    <span class="brand-mark" aria-hidden="true">R</span>
+    <span>README Studio</span>
+  </a>
+  <p class="header-note">A clean GitHub profile README, made in minutes.</p>
+</header>
+
+<main class="layout">
+  <section class="panel form-panel" aria-label="README details">
+    <div class="panel-head">
+      <h1>Build your profile README</h1>
+      <p>Fill in what you want to show. Everything updates live, and your draft is saved in this browser.</p>
+    </div>
+
+    <form id="readmeForm" autocomplete="off">
+      <fieldset>
+        <legend>Template</legend>
+        <div class="theme-grid" role="radiogroup" aria-label="Template">
+          <label class="theme-card"><input type="radio" name="theme" value="minimal" checked><span class="theme-swatch swatch-minimal" aria-hidden="true"></span><strong>Minimal</strong><small>Clean and simple</small></label>
+          <label class="theme-card"><input type="radio" name="theme" value="cute"><span class="theme-swatch swatch-cute" aria-hidden="true"></span><strong>Cute Pastel</strong><small>Soft and friendly</small></label>
+          <label class="theme-card"><input type="radio" name="theme" value="dark"><span class="theme-swatch swatch-dark" aria-hidden="true"></span><strong>Dark</strong><small>Bold and modern</small></label>
+          <label class="theme-card"><input type="radio" name="theme" value="developer"><span class="theme-swatch swatch-developer" aria-hidden="true"></span><strong>Developer</strong><small>Technical and direct</small></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>About you</legend>
+        <div class="field-grid">
+          <label>Your name<input id="name" type="text" placeholder="e.g. Taimiya Tahsin"></label>
+          <label>Tagline / role<input id="tagline" type="text" placeholder="e.g. CSE student and web developer"></label>
+        </div>
+        <label>About<textarea id="about" rows="3" placeholder="A short introduction. What do you build, and what are you interested in?"></textarea></label>
+        <div class="field-grid">
+          <label>Location<input id="location" type="text" placeholder="e.g. Barishal, Bangladesh"></label>
+          <label>Currently learning<input id="learning" type="text" placeholder="e.g. JavaScript and React"></label>
+        </div>
+        <label>Currently working on<input id="working" type="text" placeholder="e.g. A color palette generator"></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Skills</legend>
+        <div class="chip-grid" id="skillChips">
+          <label class="chip"><input type="checkbox" name="skill" value="HTML"><span>HTML</span></label>
+          <label class="chip"><input type="checkbox" name="skill" value="CSS"><span>CSS</span></label>
+          <label class="chip"><input type="checkbox" name="skill" value="JavaScript"><span>JavaScript</span></label>
+          <label class="chip"><input type="checkbox" name="skill" value="TypeScript"><span>TypeScript</span></label>
+          <label class="chip"><input type="checkbox" name="skill" value="React"><span>React</span></label>
+          <label class="chip"><input type="checkbox" name="skill" value="Node.js"><span>Node.js</span></label>
+          <label class="chip"><input type="checkbox" name="skill" value="Python"><span>Python</span></label>
+          <label class="chip"><input type="checkbox" name="skill" value="C"><span>C</span></label>
+          <label class="chip"><input type="checkbox" name="skill" value="C++"><span>C++</span></label>
+          <label class="chip"><input type="checkbox" name="skill" value="Java"><span>Java</span></label>
+          <label class="chip"><input type="checkbox" name="skill" value="Git"><span>Git</span></label>
+          <label class="chip"><input type="checkbox" name="skill" value="GitHub"><span>GitHub</span></label>
+          <label class="chip"><input type="checkbox" name="skill" value="Figma"><span>Figma</span></label>
+          <label class="chip"><input type="checkbox" name="skill" value="Tailwind CSS"><span>Tailwind CSS</span></label>
+          <label class="chip"><input type="checkbox" name="skill" value="MySQL"><span>MySQL</span></label>
+          <label class="chip"><input type="checkbox" name="skill" value="MongoDB"><span>MongoDB</span></label>
+        </div>
+        <label>Other skills (comma separated)<input id="customSkills" type="text" placeholder="e.g. VS Code, Canva, Problem Solving"></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Projects</legend>
+        <p class="hint">Add up to three projects you are proud of.</p>
+        <div class="project-box">
+          <h2>Project 1</h2>
+          <div class="field-grid">
+            <label>Name<input id="project1Name" type="text" placeholder="Project name"></label>
+            <label>Link<input id="project1Link" type="url" placeholder="https://github.com/you/project"></label>
+          </div>
+          <label>Description<input id="project1Desc" type="text" placeholder="What does it do?"></label>
+        </div>
+        <div class="project-box">
+          <h2>Project 2</h2>
+          <div class="field-grid">
+            <label>Name<input id="project2Name" type="text" placeholder="Project name"></label>
+            <label>Link<input id="project2Link" type="url" placeholder="https://github.com/you/project"></label>
+          </div>
+          <label>Description<input id="project2Desc" type="text" placeholder="What does it do?"></label>
+        </div>
+        <div class="project-box">
+          <h2>Project 3</h2>
+          <div class="field-grid">
+            <label>Name<input id="project3Name" type="text" placeholder="Project name"></label>
+            <label>Link<input id="project3Link" type="url" placeholder="https://github.com/you/project"></label>
+          </div>
+          <label>Description<input id="project3Desc" type="text" placeholder="What does it do?"></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Connect</legend>
+        <div class="field-grid">
+          <label>GitHub username<input id="github" type="text" placeholder="e.g. taimiyatahsin"></label>
+          <label>LinkedIn username or URL<input id="linkedin" type="text" placeholder="e.g. taimiyatahsin"></label>
+          <label>Portfolio URL<input id="portfolio" type="url" placeholder="https://your-site.example"></label>
+          <label>Email<input id="email" type="email" placeholder="you@example.com"></label>
+          <label>X username<input id="twitter" type="text" placeholder="e.g. yourhandle"></label>
+          <label>Instagram username<input id="instagram" type="text" placeholder="e.g. yourhandle"></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Optional cards</legend>
+        <p class="hint">These use your GitHub username above. They stay off unless you turn them on.</p>
+        <label class="toggle"><input id="showStats" type="checkbox"><span>GitHub stats card</span></label>
+        <label class="toggle"><input id="showLanguages" type="checkbox"><span>Top languages card</span></label>
+        <label class="toggle"><input id="showVisitors" type="checkbox"><span>Profile visitor badge</span></label>
+        <p class="hint warn" id="statsHint" hidden>Add your GitHub username to include the selected cards.</p>
+      </fieldset>
+    </form>
+  </section>
+
+  <section class="panel preview-panel" aria-label="Preview and export">
+    <div class="preview-toolbar">
+      <div class="tabs" role="tablist" aria-label="Preview mode">
+        <button type="button" class="tab is-active" id="tabPreview" role="tab" aria-selected="true" aria-controls="previewPane">Preview</button>
+        <button type="button" class="tab" id="tabMarkdown" role="tab" aria-selected="false" aria-controls="markdownPane">Markdown</button>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn btn-soft" id="sampleBtn">Sample data</button>
+        <button type="button" class="btn btn-soft" id="resetBtn">Clear</button>
+      </div>
+    </div>
+
+    <div id="previewPane" class="preview-card theme-minimal" role="tabpanel" aria-labelledby="tabPreview"></div>
+    <div id="markdownPane" class="markdown-card" role="tabpanel" aria-labelledby="tabMarkdown" hidden>
+      <pre><code id="markdownCode"></code></pre>
+    </div>
+
+    <div class="export-actions">
+      <button type="button" class="btn btn-primary" id="copyBtn">Copy Markdown</button>
+      <button type="button" class="btn btn-secondary" id="downloadBtn">Download README.md</button>
+    </div>
+    <ol class="steps">
+      <li>Create a public repository with the same name as your GitHub username.</li>
+      <li>Add a file named <code>README.md</code> and paste the copied markdown.</li>
+      <li>Commit it, and the README appears on your profile.</li>
+    </ol>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>README Studio runs fully in your browser. Nothing you type is uploaded.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
